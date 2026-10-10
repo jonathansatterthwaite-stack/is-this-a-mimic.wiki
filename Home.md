@@ -10,8 +10,8 @@ Is This A Mimic(s)? (ITAM(s)? for short) is an inventory manager for tabletop RP
 
 | | |
 |---|---|
-| **Windows** | [IsThisAMimic.exe](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest/download/IsThisAMimic.exe): one file, nothing to install. |
-| **Android** | [IsThisAMimic.apk](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest/download/IsThisAMimic.apk): Android 7.0 or newer. |
+| **Windows** | [ITAMSapp.exe](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest/download/ITAMSapp.exe): one file, nothing to install. |
+| **Android** | [ITAMSapp.apk](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest/download/ITAMSapp.apk): Android 7.0 or newer. |
 | **Browser** | [Open the web app](https://jonathansatterthwaite-stack.github.io/is-this-a-mimic/app/): any modern browser, on PC or phone. |
 
 See [[Getting Started]] for installing and your first character.

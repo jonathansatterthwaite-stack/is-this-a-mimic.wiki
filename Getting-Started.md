@@ -1,11 +1,11 @@
 
 ## Install
 
-**Windows**: download [IsThisAMimic.exe](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest/download/IsThisAMimic.exe), put it anywhere (your Desktop is fine) and double-click it. It opens in its own window using the Edge that comes with Windows. Closing the window closes the app.
+**Windows**: download [ITAMSapp.exe](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest/download/ITAMSapp.exe), put it anywhere (your Desktop is fine) and double-click it. It opens in its own window using the Edge that comes with Windows. Closing the window closes the app.
 
 Windows may warn you the first time, because the app isn't code-signed. Choose **More info → Run anyway**.
 
-**Android**: download [IsThisAMimic.apk](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest/download/IsThisAMimic.apk) on the phone and open it. Android asks you to allow installing apps from wherever you opened it (Files or Chrome): allow it. Google Play Protect may warn that it isn't from the Play Store.
+**Android**: download [ITAMSapp.apk](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest/download/ITAMSapp.apk) on the phone and open it. Android asks you to allow installing apps from wherever you opened it (Files or Chrome): allow it. Google Play Protect may warn that it isn't from the Play Store.
 
 **Browser**: open the [web app](https://jonathansatterthwaite-stack.github.io/is-this-a-mimic/app/). It works offline after the first visit, and your browser may offer to install it to your home screen. Its data stays in that browser only, so [[export a backup|Settings and Backups]] now and then.
 

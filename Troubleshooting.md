@@ -3,6 +3,8 @@
 
 **Windows says it protected my PC.** The app isn't code-signed, so SmartScreen warns about it. Choose **More info → Run anyway**.
 
+**Windows Defender quarantined the download** (as *Trojan:Win32/Wacatac.B!ml*). That's a false alarm from its automatic guesswork, which flagged versions up to 1.0.1. Download the latest version (ITAMSapp.exe), which it doesn't flag. To keep an older one, restore it in Windows Security → Virus & threat protection → Protection history.
+
 **Android won't install the APK.** Allow "Install unknown apps" for the app you opened it with (Files, Chrome…). If Play Protect warns, choose to install anyway.
 
 **Android says the app conflicts with an existing one.** An update has to be signed with the same key as the version you have. If you installed a copy from somewhere else, export your characters, uninstall it, then install the new one.

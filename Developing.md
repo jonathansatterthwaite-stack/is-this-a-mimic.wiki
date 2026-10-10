@@ -20,14 +20,14 @@ After changing the app's files, bump `VERSION` in `sw.js` so installed copies re
 
 ## Building the Windows app
 
-`IsThisAMimic.exe` is the party server and a launcher (`desktop.py`) in one file, built with PyInstaller. It opens the app in an Edge (or Chrome) app window, and keeps its data in `%APPDATA%\IsThisAMimic\my-data`, shared by every the app window on the PC.
+`ITAMSapp.exe` is the party server and a launcher (`desktop.py`) in one file, built with PyInstaller. It opens the app in an Edge (or Chrome) app window, and keeps its data in `%APPDATA%\IsThisAMimic\my-data`, shared by every the app window on the PC.
 
 ```bash
 python -m pip install pyinstaller pillow
 python tools/build_exe.py
 ```
 
-It's written to `dist/IsThisAMimic.exe`.
+It's written to `dist/ITAMSapp.exe`.
 
 ## Building the Android app
 
