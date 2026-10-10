@@ -1,10 +1,10 @@
-# Is This A Mimic? user guide
+# Is This A Mimic(s)? user guide
 
-Is This A Mimic? is an inventory manager for tabletop RPGs, with D&D 5e built in. Keep track of what your character carries, where it is and what it weighs. Use it on your own, or run a party where everyone at the table has their own inventory, trades items and buys from the GM's shops.
+Is This A Mimic(s)? (ITAM(s)? for short) is an inventory manager for tabletop RPGs, with D&D 5e built in. Keep track of what your character carries, where it is and what it weighs. Use it on your own, or run a party where everyone at the table has their own inventory, trades items and buys from the GM's shops.
 
 ![The inventory, with the character panel and a backpack](images/inventory-list.png)
 
-*Is This A Mimic? is the new name of Pack Rat, as a fresh start: see [[Getting Started]].*
+*Is This A Mimic(s)? is the new name of Pack Rat, as a fresh start: see [[Getting Started]].*
 
 ## Get the app
 
@@ -49,4 +49,4 @@ See [[Getting Started]] for installing and your first character.
 - [[Troubleshooting]]: install warnings, joining problems, where your data is.
 - [[Developing]]: running it from source, building the apps, where things are.
 
-Is This A Mimic? includes material from the System Reference Document 5.1 by Wizards of the Coast LLC (CC BY 4.0). It's an unofficial fan tool.
+Is This A Mimic(s)? includes material from the System Reference Document 5.1 by Wizards of the Coast LLC (CC BY 4.0). It's an unofficial fan tool.

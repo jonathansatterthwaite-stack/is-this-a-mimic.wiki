@@ -1,4 +1,4 @@
-Is This A Mimic? is an inventory engine. Everything that belongs to one game comes from a **game system**: its item templates, features, states, money, weight unit, catalog, roll tables, its own words for a few things, and the panels above the inventory.
+Is This A Mimic(s)? is an inventory engine. Everything that belongs to one game comes from a **game system**: its item templates, features, states, money, weight unit, catalog, roll tables, its own words for a few things, and the panels above the inventory.
 
 D&D 5e (SRD 5.1) comes with the app, written as a system ([js/systems/dnd5e.js](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/blob/main/js/systems/dnd5e.js), [js/systems/dnd5e-panels.js](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/blob/main/js/systems/dnd5e-panels.js)). So does a small made-up example deliberately unlike it, **Slot Delve** ([js/systems/slot-delve.js](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/blob/main/js/systems/slot-delve.js)): slots instead of pounds, the silver standard, armor points instead of Armor Class. Read the two side by side.
 

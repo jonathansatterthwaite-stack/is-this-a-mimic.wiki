@@ -1,6 +1,6 @@
 For people who want to run the app from its source, change it, or build the apps. (To use it, see [[Getting Started]].)
 
-Is This A Mimic? is plain HTML, CSS and JavaScript (classic scripts, no build step). The party server is Python's standard library only; the Android app has a Java port of it. The source is the [is-this-a-mimic repository](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic).
+Is This A Mimic(s)? is plain HTML, CSS and JavaScript (classic scripts, no build step). The party server is Python's standard library only; the Android app has a Java port of it. The source is the [is-this-a-mimic repository](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic).
 
 ## Running it from source
 

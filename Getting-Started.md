@@ -11,7 +11,7 @@ Windows may warn you the first time, because the app isn't code-signed. Choose *
 
 To update the Windows or Android app, download the new version the same way. Your characters are kept.
 
-**Coming from Pack Rat?** Is This A Mimic? is Pack Rat under a new name, as a fresh start: install it anew (on Android it installs over Pack Rat). Pack Rat's data is deleted the first time it starts, and Pack Rat's files can't be imported.
+**Coming from Pack Rat?** Is This A Mimic(s)? is Pack Rat under a new name, as a fresh start: install it anew (on Android it installs over Pack Rat). Pack Rat's data is deleted the first time it starts, and Pack Rat's files can't be imported.
 
 ## Your first character
 
@@ -48,7 +48,7 @@ Keep them, change them, or remove them. They're the same kind of [[drawn icons|D
 
 On a phone the tabs are along the bottom.
 
-<img src="images/phone-inventory.png" alt="Is This A Mimic? on a phone" width="320">
+<img src="images/phone-inventory.png" alt="Is This A Mimic(s)? on a phone" width="320">
 
 The app follows your device's light or dark mode.
 

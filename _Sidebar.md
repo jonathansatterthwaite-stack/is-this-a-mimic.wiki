@@ -31,4 +31,4 @@
 - [[Troubleshooting]]
 - [[Developing]]
 
-[Download Is This A Mimic?](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest)
+[Download Is This A Mimic(s)?](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest)
