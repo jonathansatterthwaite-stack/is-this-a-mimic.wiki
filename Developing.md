@@ -55,7 +55,10 @@ Item icons are generated too: `tools/build_icons.py` builds `js/icons-data.js` f
 ```bash
 python tools/publish.py                                       # stage, commit and push; the site redeploys
 python tools/publish.py --release --title "…" --notes notes.md   # also build the exe and APK and publish a release
+python tools/publish.py --release --version 1.2.0 …             # (the next minor version unless given)
 ```
+
+The published copy says which version it is: `publish.py` writes it into `APP_VERSION` in `js/app.js` (the project's own copy says `"dev"`); a site-only publish carries the latest release's number. **Check for updates** compares it with GitHub's latest release, and the Windows app's **Install and restart** is `server.update_app` (`/api/update`, the app's own window only): it downloads `ITAMSapp.exe`, checks its SHA-256 against the release's, swaps it in (the running exe is renamed `.exe.old`) and starts it with `--after-update`, which waits for the old one to stop.
 
 `tools/publish.py` copies the project into a clone of the repository without private or local files (the signing keystore, `dist/`, caches), swaps in the SRD-only item data, commits and pushes. GitHub Actions then deploys the download page (`site/index.html`) and the web app (at `/app/`) to GitHub Pages. With `--release` it builds the exe and APK from that copy and uploads them to a new release, so the download links always point at the latest one.
 

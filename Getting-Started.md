@@ -9,7 +9,7 @@ Windows may warn you the first time, because the app isn't code-signed. Choose *
 
 **Browser**: open the [web app](https://jonathansatterthwaite-stack.github.io/is-this-a-mimic/app/). It works offline after the first visit, and your browser may offer to install it to your home screen. Its data stays in that browser only, so [[export a backup|Settings and Backups]] now and then.
 
-To update the Windows or Android app, download the new version the same way. Your characters are kept.
+To update the Windows or Android app: **Settings → Version → Check for updates**, then **Install and restart** (Windows) or **Download it** (Android); see [[Settings and Backups#version-and-updates]]. Or download the new version the same way as the first. Your characters are kept. (Versions before 1.0.4 have no update button: download 1.0.4 or later once by hand.)
 
 **Coming from Pack Rat?** Is This A Mimic(s)? is Pack Rat under a new name, as a fresh start: install it anew (on Android it installs over Pack Rat). Pack Rat's data is deleted the first time it starts, and Pack Rat's files can't be imported.
 

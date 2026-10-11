@@ -5,6 +5,8 @@
 
 **Windows Defender quarantined the download** (as *Trojan:Win32/Wacatac.B!ml*). That's a false alarm from its automatic guesswork, which flagged versions up to 1.0.1. Download the latest version (ITAMSapp.exe), which it doesn't flag. To keep an older one, restore it in Windows Security → Virus & threat protection → Protection history.
 
+**Install and restart didn't work.** Nothing was changed: it only replaces the app once the download has arrived whole and matches GitHub's checksum. Try again later, or download the new version by hand. After an update, the old version's file stays next to the new one (`ITAMSapp.exe.old`) until the next start, when it's deleted.
+
 **Android won't install the APK.** Allow "Install unknown apps" for the app you opened it with (Files, Chrome…). If Play Protect warns, choose to install anyway.
 
 **Android says the app conflicts with an existing one.** An update has to be signed with the same key as the version you have. If you installed a copy from somewhere else, export your characters, uninstall it, then install the new one.

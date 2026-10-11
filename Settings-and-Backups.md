@@ -44,6 +44,17 @@ In the Windows and Android apps, **Host a party** and **Join someone else's part
 
 **Open the guide** opens this wiki.
 
+## Version and updates
+
+The **Version** card says which version this is. **Check for updates** asks GitHub whether there's a newer one (only when you press it: the app works offline otherwise). If there is, it says so, with **What's new**, and how to get it on this device:
+
+- **Windows app**: **Install and restart** downloads it, checks it against GitHub's checksum, puts it in place of this one and restarts the app. Your data stays as it is. (If players are connected, it asks first: the restart stops the party.)
+- **Android app**: **Download it** downloads the new APK; Android asks to install it over this one. Your data stays as it is.
+- **Web app**: **Reload** loads the newest version.
+- A player's browser (it uses the host's copy), or a copy run from its source: **Open the downloads**.
+
+![The Version card](images/settings-version.png)
+
 ## Characters and rules
 
 They belong to a campaign, so they're on its card in **Settings → Campaigns** (see [[Campaigns]]):
