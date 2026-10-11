@@ -1,7 +1,13 @@
 
-The **Combat** panel, above your inventory, shows your equipped weapons ready to use. It's D&D 5e's: it comes with that game system, like the character panel (other systems bring panels of their own).
+The **Equipment** panel, above your inventory, shows what you have equipped where, and your weapons ready to use. It's D&D 5e's: it comes with that game system, like the character panel (other systems bring panels of their own).
 
-![The combat panel](images/combat-panel.png)
+![The Equipment panel](images/equipment-panel.png)
+
+## Equipment slots
+
+At the top, a box for each of D&D 5e's **slots** (two **Hands** and **Armor**): how full it is (*Hands 2 / 2*), and what's in it. Tap a name for its details. A slot holding more than it should (three weapons in two hands) shows red. See [[Your Inventory#equipment-slots]] for how slots work.
+
+## Attacks
 
 For each weapon:
 
@@ -20,7 +26,7 @@ An **unarmed strike** is always listed.
 - Set your **proficiency bonus**, and whether you're proficient with **Simple** and **Martial** weapons, at the top of the panel.
 - Weapons carried but not equipped are listed under the attacks: tap one to equip it.
 
-Tap the arrow on the panel to collapse it; its header still lists your equipped weapons.
+Tap the arrow on the panel to collapse it; its header still shows the slots (*Hands 2/2 · Armor 1/1*) and lists your equipped weapons.
 
 ## Armor Class
 

@@ -1,5 +1,5 @@
 
-The **Inventory** tab is your character: the panels of the campaign's game system (D&D 5e: the character panel and the [[Combat]] panel), and everything carried.
+The **Inventory** tab is your character: the panels of the campaign's game system (D&D 5e: the character panel and the [[Equipment]] panel), and everything carried.
 
 ![The inventory](images/inventory-list.png)
 
@@ -25,9 +25,13 @@ Capacity is STR × 15 lb, times **Carry** (beside STR and DEX): ×½ for Tiny cr
 
 ## List or tiles
 
-Every list has a search box and a **View** button. View opens a panel over the list: **Filter**, **Sort by**, **Layout** (list or tiles) with, beside it, the **icon shape** for rows, **Show on rows** or **Show on tiles**, and **Search tips**. The button has a dot while a filter is on, and the filter in use shows as a chip under the search (its **✕** takes it off).
+Every list has a search box and a **View** button. View opens a panel over the list: **Filter**, **Sort by**, **Layout** (list or tiles) with, beside it, the **icon shape** for rows or the **tile size** for tiles, **Show on rows** or **Show on tiles**, and **Search tips**. The button has a dot while a filter is on, and the filter in use shows as a chip under the search (its **✕** takes it off).
 
 ![Tile view](images/inventory-tiles.png)
+
+**Tile size** (tile view): *Small*, *Medium* (to start with), *Large* or *Extra large*; names and details grow with the tiles. Each list keeps its own. A row of tiles that isn't full sits in the middle of its container.
+
+![Large tiles](images/inventory-tiles-large.png)
 
 <img src="images/phone-tiles.png" alt="Tiles on a phone" width="320">
 
@@ -84,7 +88,7 @@ Other lists have the menu too, with their own options: **Add to inventory** in t
 
 ## Equipment slots
 
-A game system can have **slots**: where equipped things go. D&D 5e has two **Hands** and **Armor**: a weapon takes a hand, a two-handed one both (and a versatile one, while it's **Two-handed**), a shield a hand, armor the armor slot. A line above your inventory shows them (*Hands 2/2 · Armor 1/1*); tap it for what's in each, to unequip.
+A game system can have **slots**: where equipped things go. D&D 5e has two **Hands** and **Armor**: a weapon takes a hand, a two-handed one both (and a versatile one, while it's **Two-handed**), a shield a hand, armor the armor slot. D&D 5e's [[Equipment]] panel shows them, with what's in each. (A game system whose panels don't show them has a line above the inventory instead, *Hands 2/2 · Armor 1/1*: tap it for what's in each, to unequip.)
 
 Equipping into a full slot asks what to take out: **Unequip** what's there, or switch off what makes it take more room (*Longsword: Two-handed off*, to take a shield). An item's details say where it **Equips in**.
 

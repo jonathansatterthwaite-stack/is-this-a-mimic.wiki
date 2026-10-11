@@ -18,9 +18,9 @@ Items start with the features their template gives them (see [[Catalog and Custo
 | **Bundle** | Sold in bundles, like 20 arrows: cost and weight are per bundle. | Bundle size. |
 | **Attunement** (D&D 5e) | Needs attunement to use: it can be **Attuned** (see [[Item States and Rules]]). | None. |
 | **Armor bonus** (D&D 5e) | Adds to your Armor Class while worn. | The bonus. |
-| **Weapon** (D&D 5e) | Used to attack: shows in the [[Combat]] panel. | Melee or ranged, damage, damage type, properties, magic bonus. |
+| **Weapon** (D&D 5e) | Used to attack: shows in the [[Equipment]] panel. | Melee or ranged, damage, damage type, properties, magic bonus. |
 | **Armor** (D&D 5e) | Worn for Armor Class: a suit of armor, or a shield. | Base AC, Dex modifier, Strength needed, stealth disadvantage, magic bonus. |
-| **Ammunition** (D&D 5e) | Fired by a weapon: listed with it in the Combat panel, and goes in quivers and cases. | Magic bonus. |
+| **Ammunition** (D&D 5e) | Fired by a weapon: listed with it in the Equipment panel, and goes in quivers and cases. | Magic bonus. |
 
 Unticking a feature removes its settings from the item when you save.
 

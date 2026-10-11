@@ -22,7 +22,7 @@ See [[Getting Started]] for installing and your first character.
 - [[Getting Started]]: install, your first character, the screens.
 - [[Your Inventory]]: adding items, list and tile views, filters, stacks, the character panel.
 - [[Containers]]: backpacks, gear strapped outside, quivers and cases, waterskins.
-- [[Combat]]: attacks, damage and ammunition at a glance.
+- [[Equipment]]: what's equipped where, and attacks, damage and ammunition at a glance.
 - [[Coins]]: the coin purse, buying, selling and change.
 - [[Sets and Drawing Cards]]: decks of cards and other sets, drawing at random.
 - [[Writing and Pictures]]: letters, books, maps and handouts.

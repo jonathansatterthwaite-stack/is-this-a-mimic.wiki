@@ -4,7 +4,7 @@
 - [[Getting Started]]
 - [[Your Inventory]]
 - [[Containers]]
-- [[Combat]]
+- [[Equipment]]
 - [[Coins]]
 - [[Sets and Drawing Cards]]
 - [[Writing and Pictures]]

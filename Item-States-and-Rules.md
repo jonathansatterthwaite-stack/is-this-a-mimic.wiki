@@ -7,7 +7,7 @@ The states come with the campaign's game system, and a campaign can add its own.
 | **Attuned** | The player (a checkbox in the item's details) | Only items that need attunement. A limit per character: 3, unless the GM changes it (**Attunement slots** on the character's card in the GM tab). Going over warns. |
 | **Identified** | The GM | |
 | **Cursed** | The GM | |
-| **Two-handed** | The player | Only versatile weapons. Its damage in the [[Combat]] panel is the two-handed one, and it takes both hands (see [[Your Inventory]]). |
+| **Two-handed** | The player | Only versatile weapons. Its damage in the [[Equipment]] panel is the two-handed one, and it takes both hands (see [[Your Inventory]]). |
 
 **The campaign's own states**: **Settings → Campaigns**, the campaign's **Item states** lists the game system's (they can't be removed) and its own. **Add a state**: its name (*Broken*, *Lit*, *Wet*…), who switches it (the player, or only the GM; rules can switch any), which items can have it (those with a feature), and a limit per character if you like. They work like the system's: layers, rules, the GM's overrides, `s:` in a search. In a party, everyone's device gets the GM's.
 

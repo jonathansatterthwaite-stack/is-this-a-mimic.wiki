@@ -54,7 +54,7 @@ A template decides an item's fields and what its items can do. The built-in temp
 
 Templates nest: one under another is a kind of it. The top ones are the filters and colours (D&D 5e: Weapon, Armor, **Gear & Tools**, **Consumables**, Container, Magic Item, **Treasure & Trinkets**, Document); Gear & Tools has Adventuring Gear, Tool and Equipment Pack under it, Consumables has Potion or Supply, Ammunition and Poison. A template's categories are the next level down (Tool: Artisan's Tools, Gaming Set…).
 
-Make one by **copying** any template, built-in or yours (a *Firearm* copied from Weapon is still a weapon in the Combat panel), or start from a blank one. In the editor:
+Make one by **copying** any template, built-in or yours (a *Firearm* copied from Weapon is still a weapon in the Equipment panel), or start from a blank one. In the editor:
 
 - **Name**, **Under** (a top template, a filter of its own, or under any other), **Only gathers others** (a template with no items of its own, like Gear & Tools), **Categories** (and what they're called).
 - **Colour**: a top template has its own; under another, a shade of that one's unless you give it **A colour of its own**.

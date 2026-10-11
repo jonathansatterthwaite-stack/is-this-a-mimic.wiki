@@ -33,7 +33,7 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 }
 ```
 
-- `mimic`, `format` (1) and `id` are required. Files made by the app, the app this one replaced, are refused.
+- `mimic`, `format` (1) and `id` are required. Files made by Pack Rat, the app this one replaced, are refused.
   - `id` must not be one the app already has: to change D&D 5e, export it and give your copy a new id.
   - Re-importing a file with the same id updates that system.
 - Everything else is optional, apart from at least one template.
@@ -282,7 +282,7 @@ it has them, else its first template. Leave it out to keep them.
 ## Panels
 
 Panels are your system's own screens:
-- `"inventory"` panels sit above the inventory (D&D 5e: Character and Combat; Slot Delve: Adventurer and Weapons);
+- `"inventory"` panels sit above the inventory (D&D 5e: Character and Equipment; Slot Delve: Adventurer and Weapons);
 - `"gm-player"` panels give the summary on the GM's player cards.
 
 ```json
@@ -293,6 +293,8 @@ Panels are your system's own screens:
 "panelLib": "…script every panel gets first (shared rules)…"
 ```
 
+**`shows`** (optional, on an inventory panel): what the panel shows in place of the app's own. `["slots"]`: the panel shows the equipment slots (from `state.slots`), so the app leaves out its line of slots above the inventory. D&D 5e's Equipment panel does this.
+
 **The sandbox:** a panel is HTML and JavaScript running in a **sandboxed frame**. It can't reach the app's page, storage, cookies or the network; it only gets what the app sends it. It does get the app's stylesheet, so the app's classes (`stats`, `stat`, `attack-grid`, `chip`, `muted`…) look right in light and dark mode.
 
 **The `Mimic` object**
@@ -302,6 +304,7 @@ Panels are your system's own screens:
   - `state.items`: one per inventory entry, as it is now: `{ uid, name, qty, equipped, states, values, features, main, template, root, location, inHolder, item, icon }`.
   - `state.totals`: `{ carried, coinsWorth, gearWorth, coins: [{ key, count }] }`.
   - `state.limits`: per limited state, `{ count, limit }`.
+  - `state.slots`: the equipment slots (see `slots`), each `{ key, label, count, used, items: [{ uid, size }] }`: how many places, how many are taken, and by which items.
   - `state.values`: `{ global: { name: n }, local: { name: n } }`: the Global values and the character's Locals (each item's own Locals are its `values`).
   - `state.settings`: the campaign's rules settings.
 - **`Mimic.request(action, args)`** asks for a change. The app checks each request first:

@@ -31,7 +31,7 @@ Keep them, change them, or remove them. They're the same kind of [[drawn icons|D
 1. Set **STR** and **DEX** in the character panel (D&D 5e). They drive your carrying capacity, Armor Class and attacks. Another game system's panels have their own.
 2. Open the **Catalog** tab and add your starting gear. An equipment pack (e.g. *Explorer's Pack*) can be unpacked straight into a backpack: see [[Containers]].
 3. Add your coins by tapping them in the character panel (see [[Coins]]).
-4. Equip your armor and weapons with the shield or sword button on their rows. Your AC and the [[Combat]] panel update.
+4. Equip your armor and weapons with the shield or sword button on their rows. Your AC and the [[Equipment]] panel update.
 
 ![The character panel](images/character-panel.png)
 

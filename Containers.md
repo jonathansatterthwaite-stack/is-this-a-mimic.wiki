@@ -43,7 +43,7 @@ A container can take anything, or **only** certain things: rules for certain ite
 | Crossbow bolt case | 20 bolts |
 | Map or scroll case | 10 rolled-up sheets of paper, maps, letters, notes or scrolls. Parchment counts double. |
 
-Moving a big stack in moves only what fits, and the rest stays where it was. Something it doesn't take can't go in (it says what it holds). The [[Combat]] panel uses the ammunition in quivers first.
+Moving a big stack in moves only what fits, and the rest stays where it was. Something it doesn't take can't go in (it says what it holds). The [[Equipment]] panel uses the ammunition in quivers first.
 
 [[Coins]] are items, so your coin purse, a coin pouch or a **piggy bank** is just a container that takes the coins. It can keep them **apart** from your Coins panel: they're still yours, just not counted there until they come out.
 
