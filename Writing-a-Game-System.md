@@ -319,6 +319,6 @@ Panels are your system's own screens:
   - Each part is `{ text, icon?, title?, warn?, closed? }` or `{ coins: true }` (the coin purse).
   - Parts marked `closed` only show while the panel is collapsed.
 - **gm-player panels** use `Mimic.on("compute", state => ({ stats: [{ label, value, title?, sub?, warn? }], chips: [text], notes: [text] }))` instead of `"state"`.
-- **Helpers:** `Mimic.h(tag, attrs, ...children)`, `Mimic.icon(name)`, `Mimic.markup(html)` (an item's `icon` markup), `Mimic.render(el, ...children)`, `Mimic.fmtMod(n)`, `Mimic.glossary`.
+- **Helpers:** `Mimic.h(tag, attrs, ...children)`, `Mimic.icon(name)`, `Mimic.markup(html)` (an item's `icon` markup), `Mimic.render(el, ...children)` (a field being typed in stays as it is while the panel redraws: give inputs an `aria-label` or `name`), `Mimic.fmtMod(n)`, `Mimic.glossary`.
 
 **Writing panels as functions:** the built-in systems write panels as JavaScript functions and put their source in the file (`"(" + fn + ")();"`), so they can be read and checked like any other code. Do the same, or write the HTML directly.

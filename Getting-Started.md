@@ -46,7 +46,11 @@ Keep them, change them, or remove them. They're the same kind of [[drawn icons|D
 | **Party** | Only in a party: the other players, trades, and for the host the devices. See [[Party Play]]. |
 | **Settings** | **This device** (mode, role, animations, the party, this guide), **Campaigns** (each one's characters and rules) and **Files** (everything you've made, and backups). See [[Settings and Backups]], [[Campaigns]] and [[Files]]. |
 
-On a phone the tabs are along the bottom.
+**The top bar** has the app's logo, the **character picker** (the campaign over the character's name: tap it to switch), the small **Play / Edit switch** (see [[Settings and Backups#mode-play-or-edit]]) and, on a wide screen, the tabs. The switch sits in the middle of a wide screen, beside the character picker when the tabs need the room, and on the right on a phone; it shows *Play* and *Edit*, or a die and a pencil when there isn't room for the words.
+
+![The top bar on a wide screen](images/topbar-wide.png)
+
+On a phone the tabs are along the bottom, and the switch is on the right of the top bar.
 
 <img src="images/phone-inventory.png" alt="Is This A Mimic(s)? on a phone" width="320">
 
