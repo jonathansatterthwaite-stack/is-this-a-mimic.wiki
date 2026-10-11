@@ -1,5 +1,5 @@
 
-Your coins are in your **coin purse**: an item in your inventory, a container that takes coins. Tap the coins in the character panel to open it.
+Your coins are in your **coin purse**: an item in your inventory, a container that takes coins. Tap the coins in the character panel to open it. Players don't see the purse in their inventory list (it's **GM only**: see [[Catalog and Custom Items#visible-to]]); the GM sees it, and can make it visible to everyone.
 
 Coins are items (a *Gold piece*, a *Silver piece*…: Treasure ▸ Coin in the catalog). The ones in your purse show in its details, not in your inventory list. Others can go elsewhere: a pouch, a chest, a piggy bank, or your person.
 

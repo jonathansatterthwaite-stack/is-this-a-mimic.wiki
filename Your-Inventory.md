@@ -96,6 +96,8 @@ Equipping into a full slot asks what to take out: **Unequip** what's there, or s
 
 ## An item's details
 
+Items the GM has made **GM only** aren't listed for players (the coin purse among them: open it from the coins in the character panel); the GM sees them tagged *GM only* (see [[Catalog and Custom Items#visible-to]]).
+
 Tap an item (its name or its icon) to open its details. Its icon (or picture) shows large and faint behind them, like a watermark. On a wide screen they open in a panel on the right instead, beside the list: tap another item to see its details there, **⤢** to open them as a window, **✕** (or Escape) to close the panel (see **Wide screens** in [[Settings and Backups]]).
 
 ![An item's details](images/item-details-blade.png)

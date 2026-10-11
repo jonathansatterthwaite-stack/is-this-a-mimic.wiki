@@ -29,6 +29,12 @@ Make a homebrew weapon, a family heirloom, or a +1 version of something from the
 
 The form shows the fields for the item's type (damage for weapons, AC for armor…), plus its icon, an optional image, cost, weight, rarity and description. What the item can do (hold things, have charges, need attunement…) is in the **Features** panel: see [[Item Features]].
 
+### Visible to
+
+The GM's item form has **Visible to**: *Everyone* (to start with) or **GM only**. A GM-only item isn't in players' lists: their inventory, containers, search, Location menus, the party's member lists or what they can sell; nor is anything inside it. It still counts for whoever carries it (its weight, the coins in it), and its details still open where the app links to them. The GM sees it everywhere, tagged **GM only**. (It's about what shows, not a secret: a player's device still has the item.) The coin purse is GM only to start with: see [[Coins]].
+
+![Visible to, in the GM's item form](images/item-visibility.png)
+
 ### Copies follow the catalog
 
 Every item in an inventory (or a hoard, or a shop) is a copy of its catalog item, and follows it: change a custom item and every copy changes.
