@@ -3,7 +3,7 @@ The GM tab's **Controls** is where a GM runs the game's moving parts. It has fou
 - **Panels**: your own grids of sliders, switches, buttons, dropdowns and maps for setting values in play.
 - **Values**: every value, and what it's set to.
 - **Rules**: the campaign's rule book: what happens by itself, in the world, for characters and for kinds of item (see [[the rule book|Item States and Rules#the-rule-book]]).
-- **Connections**: what reacts to what: items' rules and layers, the values they read, and what changes them.
+- **Connections**: a map of what changes what (see [Connections](#connections)).
 
 For a simpler game, switch it all off for the campaign: Settings → Campaigns → the campaign's **Rules** → **Rules, values and controls**.
 
@@ -37,7 +37,7 @@ The **clock** button beside a value starts it changing by itself: so much **a se
 
 ## Panels
 
-A **panel** is a grid you fill with controls, arranged as suits you. Each control sets a value. While you drag a slider's handles, a polygon's handle or a board's pin, your own icons follow it at once; players' follow a few times a second, and again when you let go.
+A **panel** is a grid you fill with controls, arranged as suits you. Each control sets a value, or just runs its rules. While you drag a slider's handles, a polygon's handle or a board's pin, your own icons follow it at once; players' follow a few times a second, and again when you let go.
 
 ![A panel: tabs, sliders, switches, buttons, a dropdown, a polygon and a two-handled slider](images/gm-panel.png)
 
@@ -61,12 +61,12 @@ Every control has a label and a colour (its edge, a tint of its background, and 
 |---|---|
 | **Slider** | Slide between two numbers, with a step. Taller than it's wide, it stands upright. **Handles**: *One* sets a value; *Two* sets a lower and an upper value on one track (a temperature range). |
 | **Switch** | On or off: two numbers (1 and 0 unless you change them). |
-| **Button** | Sets a value to an amount, or adds one (a negative takes away): "Doom +1". |
+| **Button** | Sets a value to an amount, or adds one (a negative takes away): "Doom +1". Or **Nothing: just its rules**: *Ring the bell* (see [A control's rules](#a-controls-rules)). |
 | **Dropdown** | A list of choices, each with a label and a number. Or, with **Lists: Players**, the party's players (see below). |
 | **Polygon** | A shape with 3 to 8 corners, each setting its own value. Drag the handle anywhere inside: the nearer a corner, the more its value. At a corner it has it all, along an edge the two ends share it, and in the middle all share it evenly. |
 | **Board** | A picture (a map, a dial) or a blank square with **pins** to drag. Each pin sets two values, from where it is across and down. Boards can have layers, pins can be pictures, and pins can be grouped (see below). |
 | **Picture** | One of your [[drawings|Drawn Icons]] (choose one, or **Draw…** one right there), or a built-in icon. A drawing that reads Global values moves with them: a wind vane turning as you set the wind. **Local values of** lets it read a character's or an item's Local values too, or those of whoever is chosen in a Players dropdown. |
-| **Text** | Words, and the value it shows (a doom clock's count). |
+| **Text** | Words, and the value it shows (a doom clock's count). Its words can show values too (see below). |
 | **Tabs** | Splits the panel into tabs, with levels (see below). |
 
 Buttons and tabs can show a drawing too (their picture button: your drawings come first).
@@ -74,6 +74,37 @@ Buttons and tabs can show a drawing too (their picture button: your drawings com
 **Sliders and switches** have **More is towards** (or **On is towards**): right or top, or left or bottom. **Dropdown choices** have a label and a value each; leave the value empty to use the label (if it's a number) or the choice's place.
 
 ![Editing a polygon control](images/gm-control-editor.png)
+
+### Following values: shown, locked, words
+
+Controls follow values, as a board's pins do. Rules don't need actions of their own to show, hide or lock a control: they set a value, and the control follows it.
+
+- **Shown when** (a control, or a whole panel in its editor): a condition, as a rule's (*global.door is 1*). While it doesn't hold, the control is hidden in Play mode; in Edit mode it shows faded, with an eye, so you can still arrange it.
+- **Locked when**: while it holds, the control can't be used (greyed, with a lock).
+- **Words with values:** a label or a Text control's words can show a value in braces: *The door is {door}*, *The storm is {global.storm}*. A value with choices shows the choice's name.
+
+![A puzzle panel in Edit mode: the secret lever hidden until the door opens, the portcullis locked](images/gm-panel-puzzle.png)
+
+### A control's rules
+
+Using a control (pressing a button, flipping a switch, letting go of a slider or polygon, picking from a dropdown, dropping a board's pin) can run rules: their When is **A control is used**. A rule can be for one control, or for every control on a panel; the control's own wins over the panel's. It can read `control.value` (its value as it's used: *if control.value is over 5*), and it runs on your device as the GM, so it can set Global values and open or close shops.
+
+A control's editor lists its rules; **+ New rule for this control** starts one. They're in the rule book (Controls → **Rules**, under **Panels**) too. Removing a control takes its rules with it; deleting a panel says how many go.
+
+![A button's editor: Nothing: just its rules, Shown when, Locked when and its rule](images/gm-control-rules.png)
+
+**Pictures you can use.** A **Picture** whose drawing has hotspots (see [[Drawn Icons]]) works on the panel: its hotspots set its values, and one with **Run the rules** runs the rules for that hotspot (*A control is used*, choosing the hotspot): pull a drawn lever, turn a dial.
+
+### Backgrounds
+
+A panel (in its editor) and a control (not a board or a Picture, which have pictures of their own) can have a **Background**: a **Picture…** (a picture file) or a **Drawing…** (one of your drawings: it moves with the values it reads).
+
+- **Fit**: *Fill it* (it may be cropped), *Fit it all in*, or *Stretch* to its shape.
+- **Fade**: none, a little or a lot: a veil over it, so the controls stay readable.
+
+A panel's goes behind its grid, and its controls become see-through to show it. A button's face lets its own background show.
+
+![A harbour panel: a picture of the sea behind it, a lantern behind a button](images/gm-panel-background.png)
 
 ### Players dropdowns
 
@@ -122,19 +153,26 @@ Panels belong to the campaign, on the GM's device (and in its backups), ready fo
 
 ## Connections
 
-![The Connections tab](images/gm-connections.png)
+**Connections** is a map of what changes what, centred on one thing at a time: a value, a panel or a control, an item, a character or a shop.
 
-**Connections** lists every item that reacts to something, by character, and what joins it up:
+![The map, centred on the Global value door](images/flow-map.png)
 
-- its **rules** in words ("When Attuned turns on: turn Cursed on");
-- its **layers** (see [[Item States and Rules]]): on or off, and what each changes or locks;
-- what it **reads**, with the values now;
-- what's **set** on it, and what **changes** it: the player, your state menu, its rules, a panel's controls;
-- what it **shows**: its live icon, what it is now.
+- **Changed by** (left): what sets it off or sets it: a control, an item's action, a rule, you by hand.
+- **This** (middle): the thing chosen, with its value now.
+- **Changes** (right): what it shows, hides, locks, moves, opens or sets.
 
-Below that, **What each Global value reaches**: for each, the items that read it, the shops that follow it, and the controls that set it. Look here before moving a dial.
+Each **wire** says why, in a word or two: **a rule** (amber), something **following the value** (blue: Shown when, Locked when, a control's words, a drawing, a shop), **set directly** by a control or a pin (grey), or **by hand** (grey, dashed).
 
-**The cog:** on a GM's device, connected items have a small cog beside their name (in inventories, item details and the Players tab). It opens Connections at that item. Players never see it.
+- **Tap a box** to centre the map on it. *Came from* shows the way you came; **Back** goes back, **Everything** to the list.
+- **Tap a wire's words** for what it is: a rule in blocks (When, Do, Applies to), with **Edit rule**, or a control's link with **Edit control**, and buttons to go to either end.
+
+![A wire's rule](images/flow-wire.png)
+
+On a wide screen, the list beside the map has everything that's connected, by kind (values, panels and their controls, characters and their items, shops), with two numbers: what changes it · what it changes. **Find…** searches it. On a phone, the list comes first; choose one and the map stacks top to bottom.
+
+<img src="images/flow-map-phone.png" alt="The map on a phone" width="300">
+
+**The cog:** on a GM's device, connected items have a small cog beside their name (in inventories, item details and the Players tab). It opens the map centred on that item. Players never see it.
 
 ## In drawings
 

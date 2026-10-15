@@ -129,7 +129,7 @@ Any layer can be a **hotspot**: touching it does something. Select the layer, op
 | **Random** | A random value: 1 to 6 in steps of 1 is a die. |
 | **Sound** | Plays a built-in sound (drum, bell, click, chime, pour, tick, whoosh, dice) or one of the drawing's own, at a volume. **Sounds of its own** keeps up to four short sound files in the drawing (a second or two each), so they go wherever it goes. |
 | **Vibrate** | A short buzz, on phones that can. |
-| **The app's own** | **Run the item's rules** for this hotspot (its rules *When a hotspot is used*, by the hotspot layer's name: name the layers to tell them apart), or **Use one of the item's actions** (as its button does: *Draw a card*). Each is done as if you'd done it by hand, with the same limits and locks. See [[Item States and Rules]]. |
+| **The app's own** | **Run the item's rules** for this hotspot (its rules *When a hotspot is used*, by the hotspot layer's name: name the layers to tell them apart), or **Use one of the item's actions** (as its button does: *Draw a card*). Each is done as if you'd done it by hand, with the same limits and locks. See [[Item States and Rules]]. On a GM panel's **Picture**, it's **Run the rules**: the rule book's rules for that hotspot (see [[GM Controls|GM Controls#a-controls-rules]]). |
 
 `bounce(t)` and `spring(t)` join `ease(t)` for animations that settle.
 

@@ -67,6 +67,7 @@ A rule is made of **blocks**, read top to bottom:
 - **It enters the inventory** (added, bought, given, traded, or taken from treasure), **it's equipped**, **it's unequipped**.
 - **It's used (a button)**: one of its actions, in its own words (*Shake one out*).
 - **A hotspot is used**: a hotspot of its [interactive drawing](Drawn-Icons#making-it-interactive), by the hotspot layer's name.
+- **A control is used**: a GM panel's control (a rule-book rule for a panel or a control on it; see [[GM Controls|GM Controls#a-controls-rules]]).
 
 It doesn't matter what made the change: you, the GM (a state, a panel's dial), a trade, another rule, or a value changing over time.
 
@@ -125,6 +126,7 @@ An item's actions are buttons in its details and its item menu (press and hold i
 - **Characters**: rules for one character.
 - **Items**: by template, then item; the rules items carry are here too (*carried by the item*).
 - **Drawings**: rules for an item drawn with a certain drawing.
+- **Panels**: rules for a panel's controls (*A control is used*). They run where the control is used, on the GM's device.
 
 Each rule's chips say what it applies to, and whether it **overrides** others, is **overridden** somewhere, or **won't run** (something in it isn't right: open it to fix it). **Search rules…** finds one by its words. **New rule** (in Edit mode) opens the rule editor: beside the rule book on a wide screen, the whole screen on a phone. A rule can have a name.
 
@@ -138,7 +140,7 @@ Each rule's chips say what it applies to, and whether it **overrides** others, i
 
 **Overriding.** For the same event (*Appraise* is pressed; *Charges reaches 0*), only the most specific rules for an item run: a character's copy beats the item, the item beats its template, a template beats the one it's under. So *Study* on all magic items says one thing, and a plain silver ring's own *Study* says another. The editor says what a rule overrides, or what overrides it.
 
-An item's Rules tab also lists the rule book's rules for it (**From the rule book**); on the GM's device, tap one to open it.
+An item's Rules tab also lists the rule book's rules for it (**From the rule book**); on the GM's device, tap one to open it. To see how it all joins up, **Controls → Connections** draws it as a map (see [[GM Controls|GM Controls#connections]]).
 
 ### Formulas
 
