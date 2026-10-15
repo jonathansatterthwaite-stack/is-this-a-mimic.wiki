@@ -1,7 +1,8 @@
-The GM tab's **Controls** is where a GM runs the game's moving parts. It has three tabs of its own:
+The GM tab's **Controls** is where a GM runs the game's moving parts. It has four tabs of its own:
 
 - **Panels**: your own grids of sliders, switches, buttons, dropdowns and maps for setting values in play.
 - **Values**: every value, and what it's set to.
+- **Rules**: the campaign's rule book: what happens by itself, in the world, for characters and for kinds of item (see [[the rule book|Item States and Rules#the-rule-book]]).
 - **Connections**: what reacts to what: items' rules and layers, the values they read, and what changes them.
 
 For a simpler game, switch it all off for the campaign: Settings → Campaigns → the campaign's **Rules** → **Rules, values and controls**.

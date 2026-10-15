@@ -8,6 +8,7 @@ Set **Settings → This device → Role on this device** to **GM**. The **GM** t
 - **Shops**: stock them in the Shops tab ([[Shops]]).
 - **Controls**: panels of sliders, switches and maps, and the values they set, ready for the session (see [[GM Controls]]).
 - **Treasure**: hoards and treasure tables (see [[Treasure]]).
+- **Rules**: the campaign's rule book (Controls → **Rules**): world rules (a gale closes a shop), and rules for characters and kinds of item (see [[the rule book|Item States and Rules#the-rule-book]]).
 
 ![Preparing as GM: the Controls tab with a panel](images/gm-prep.png)
 
@@ -22,7 +23,7 @@ In a party there are two jobs:
 - **The host** is the device running the party (the Windows or Android app that pressed **Start hosting**). It can stop the party, remove players, and choose who's a GM.
 - **GMs** run the game. Until the host chooses one, the host is the GM.
 
-The host's Party tab lists every **device** in the party by name, with what each plays. **Make GM** hands the GM role to a device, and **Revoke GM** takes it back. There can be more than one GM.
+The host's Party tab lists every **device** in the party by name, with what each plays. **Make GM** hands the GM role to a device, and **Revoke GM** takes it back. There can be more than one GM. The rule book's world rules run on one GM's device, so they happen once.
 
 ![The host's devices](images/devices-card.png)
 

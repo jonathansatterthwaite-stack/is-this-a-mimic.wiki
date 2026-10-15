@@ -49,14 +49,13 @@ Moving a big stack in moves only what fits, and the rest stays where it was. Som
 
 ## Actions
 
-A container can have **actions**, in its own words, in its item menu and its details. Each does one of these:
+A container can have **actions**, in its own words, in its item menu and its details: *Shake one out*, *Fish one out*, *Tip it out*, *Smash it*. They're made in its editor's **Rules** tab (**+ Add a rule** has ready-made ones), and each can:
 
-- **takes one out, at random** ("Shake one out", "Fish one out", "Draw a card");
-- **takes one out** that you choose;
-- **takes everything out** ("Tip it out", "Smash it");
-- **puts things in** (a list of what you carry that it takes);
+- **take one out**, at random or one you choose, or **take everything out**, then put it **straight into the inventory** or **into a window** that shows what came out (**Take one more**, **Put back**, **Keep**);
+- **put things in** (a list of what you carry that it takes);
+- and anything else a rule does, in order: *Smash it* takes everything out, then turns **Broken** on (one of the campaign's own states).
 
-and then, if you like, switches one of the item's states on or off (actions take from its main space, not its compartments): *Smash it* takes everything out, then turns **Broken** on (one of the campaign's own states, see [[Item States and Rules]]). What comes out goes where the container is. A deck of cards starts with **Draw a card** and **Take all out**, which you can reword or change (see [[Sets and Drawing Cards]]).
+What comes out goes where the container is, from its main space (not its compartments). A deck of cards starts with **Draw a card** and **Take all out** (see [[Sets and Drawing Cards]]). See [[Item States and Rules|Item States and Rules#an-items-actions]].
 
 ## How it shows what's in it
 
@@ -68,7 +67,7 @@ and then, if you like, switches one of the item's states on or off (actions take
 
 A compartment can show its contents its own way, or as the container does.
 
-![A piggy bank: only coins, kept apart, sealed, with its actions](images/container-card.png)
+![A piggy bank: only coins, kept apart, sealed](images/container-card.png)
 
 ## Liquids
 
@@ -89,7 +88,7 @@ Adding an equipment pack from the catalog (e.g. *Explorer's Pack*) lets you plan
 
 ## Making your own containers
 
-Any item can be a container: tick **Container** in its features and choose what it **Holds**: **Things** (with its capacity, weightless contents, what it takes, compartments), a **Liquid**, **Its pieces** (a set, like a deck of cards) or **A pack's contents** (unpacked when you get it). Then its actions, and how it shows what's in it. See [[Item Features]].
+Any item can be a container: tick **Container** in its features and choose what it **Holds**: **Things** (with its capacity, weightless contents, what it takes, compartments), a **Liquid**, **Its pieces** (a set, like a deck of cards) or **A pack's contents** (unpacked when you get it). Then how it shows what's in it; its actions are in its **Rules** tab. See [[Item Features]].
 
 ### Compartments
 

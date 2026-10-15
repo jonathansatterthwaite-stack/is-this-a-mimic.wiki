@@ -114,7 +114,7 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
 ```
 
 - **`who`:** the player switches `"player"` states with a checkbox on the item; only the GM switches `"gm"` ones. The GM can always override any state (On / Off / the player's choice).
-- **`requires`:** only items with that feature (or a layer for the state) can have it. **`requiresProperty`:** and only those with a property starting with it (`"Versatile"` for D&D 5e's Two-handed).
+- **`requires`:** only items with that feature (or a layer for the state) can have it. `"given"`: only items given it (a layer for it, from their editor's **+ Add a state…**), as campaign states made in the item editor are. **`requiresProperty`:** and only those with a property starting with it (`"Versatile"` for D&D 5e's Two-handed).
 - A campaign can add states of its own (Settings → Campaigns → Item states); the system's can't be removed.
 - **`limit`:** how many of a character's items can have the state on.
   - The number is the character's Local value named `value` (the GM sets it on the character's card, or in Controls → Values), else `default`.
@@ -162,9 +162,18 @@ A system is **a JSON file**. Import it in Settings → Files → Import a file. 
   - `{ "add": address, "by": … }`: charges or a Local value (negative takes away);
   - `{ "change": "local.<name>", "rate": n, "until": n }`: a Local value moving over time (`until` optional);
   - `{ "message": text }`.
-  - Rules can't set Global values: those are the GM's.
+  - Rules on items can't set Global values: those are the GM's (the GM's rule book can, see below).
 - **Formulas:** numbers and addresses, `+ - * / % ^`, brackets, and `min max clamp abs round floor ceil sqrt`: `"local.heat / 10"`.
 - **`message`:** shown to the player.
+- **An item's actions are rules too:** `{ "when": "used", "button": "Draw a card", "do": [{ "take": "random" }] }` gives the item a button with those words (in its details and item menu). `{ "when": "signal", "signal": "Flame", "do": [...] }` runs when a hotspot of its drawing asks for "Flame" (a hotspot layer of that name, with the action *Run the item's rules*). Only these two can use the actions that ask the person or open something:
+  - `{ "take": "random" | "choose" | "all", "to": "window" }`: one out at random, one you choose, or everything; straight into the inventory, or with `"to": "window"` into a window that shows what came out (Take one more, at random; Put back; Keep), as a set's draw does;
+  - `{ "putIn": 1 }`: choose something you carry to put in;
+  - `{ "use": n }`: the stack goes down by n (negative: up);
+  - `{ "details": 1 }`: show its details;
+  - `{ "press": "<button>" }`: use another of its actions.
+  A set (`deckCards`) with no `used` rules of its own has *Draw a card* (one at random) and *Take all out*.
+- **`appliesTo`** (optional): a rule an item carries applies to that item; it can also name a character (`{ "character": id }`), so it runs only for that character's copy.
+- **The campaign's rule book** (GM → Controls → **Rules**, kept in the campaign, not the system) holds rules with any `appliesTo`: `{ character, item ("<catalog id>" or "template:<id>"), drawing }`. One naming nothing is a **world** rule: it runs on the GM's device, may set Global values (`set`, `add`, `change` on `global.<name>`) and open or close a shop (`{ "shop": id, "open": 1 | 0 }`). For the same event on the same item, the most specific rule runs and the less specific ones don't (a character + an item beats an item, an item beats its template).
 
 Rules run on the device that owns the character, after every change, and `while` rules on a 4-a-second tick. A chain of state changes stops after 10 steps; a rule firing over and over (two rules undoing each other) is held back.
 

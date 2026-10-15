@@ -14,7 +14,7 @@ Sets don't stack (each has its own pieces). Selling or trading a set takes its p
 
 ## Drawing at random
 
-**Draw a card** (or **Take one at random** for other sets) opens the draw window. These are the set's **actions**: when editing it, reword them ("Fish one out"), change what they do, or add more (see [[Containers]]); they're in its item menu too.
+**Draw a card** (or **Take one at random** for other sets) opens the draw window. These are the set's **actions**, in its item menu too. A set has them until it has actions of its own: in its editor's **Rules** tab, **+ Add a rule** → **Draw a card** (and change its words: *Fish one out*), or any other (see [[Item States and Rules|Item States and Rules#an-items-actions]]).
 
 ![Four cards drawn](images/draw-window.png)
 
@@ -22,6 +22,8 @@ Sets don't stack (each has its own pieces). Selling or trading a set takes its p
 - **Draw another** draws one more. The button shows how many are left.
 - **Keep** (or closing the window) leaves the drawn pieces in your inventory.
 - **Put back** returns them all to the set; the small button on each piece returns just that one.
+
+Any container's action can use this window: **Take out of it**, **Where to: into a window** (a sack you rummage in, a bag of tiles). There it's **Take one more**, and **Put back** returns just what came out.
 
 ## Making a set
 
