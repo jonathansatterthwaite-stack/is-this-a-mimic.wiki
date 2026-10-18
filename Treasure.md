@@ -1,6 +1,6 @@
-The GM tab's **Treasure** is for loot: **hoards** you make (or roll up on **treasure tables**) and give to a character, or share out among the players.
+**Treasure** (in the **Items** tab, for GMs) is for loot: **hoards** you make (or roll up on **treasure tables**) and give to a character, or share out among the players.
 
-![The Treasure tab: a hoard and two tables](images/treasure.png)
+![Treasure: a hoard and two tables](images/treasure.png)
 
 ## Hoards
 
@@ -23,18 +23,18 @@ Hoards belong to the campaign, on the GM's device. In a party, what players **di
 
 ![A player's view of a hoard being shared](images/treasure-pick.png)
 
-For each player taking part, it pops up as an open container:
+For each player taking part, it opens as an open container, a [shared screen](Party-Play#shared-screens):
 
 - every item (in its containers) and each coin, with **Take it** (one) or **Take _ of N** (a stack, or coins);
 - what the others want ("Brother Ansel wants 2"). Anything more wanted than there is, is **contested**;
 - who's ready, and **I'm ready**. Changing a pick makes you not ready again;
-- **Later** puts it away; a banner brings it back.
+- **Later** (or **—**) puts it away in the **Shared** tray, until the GM closes it.
 
 When everyone taking part is ready, what only one of them wanted is theirs at once. The rest is for the GM to settle.
 
 ![The GM's view: who wants what](images/treasure-showing.png)
 
-**The GM's Showing section**, at the top of the Treasure tab, shows who's ready and who wants what. For each contested item:
+**The GM's Showing section**, at the top of Treasure, shows who's ready and who wants what. For each contested item:
 
 - set how many each gets (their picks to start with) and **Give**;
 - or **Roll**: one of them, at random, gets it all.

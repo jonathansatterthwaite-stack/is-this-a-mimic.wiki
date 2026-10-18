@@ -1,6 +1,8 @@
 
 Shops are run by the GM, and belong to a [[campaign|Campaigns]]: prepare them before the session, and they go to the party when the GM loads the campaign. In a party, players see the open shops on their own devices and buy with their character's coins. On your own, you can make shops for yourself too.
 
+Shops are in the **Items** tab (**Items → Shops**).
+
 ![Shops](images/shops.png)
 
 ## Buying
@@ -34,7 +36,7 @@ If a shop buys from players, it has a **Sell items to…** button. It lists what
 - **Name**, **shopkeeper**, **description** and a **sign** icon.
 - **Price adjustment**: a percentage on every price (+10% for a pricey shop, −20% for a sale).
 - **Open**: players only see open shops. **Close shop** hides it without losing anything. Or let a value decide (see *Shops that follow values* below).
-- **Add items** from the catalog (the same list as the Catalog tab, with its search and filters), including your custom items. Leave **Price** empty for the list price, or set one; leave **Stock** empty for unlimited.
+- **Add items** from the catalog (the same list as the catalog, with its search and filters), including your custom items. Leave **Price** empty for the list price, or set one; leave **Stock** empty for unlimited.
 
 ### Shops that follow values
 

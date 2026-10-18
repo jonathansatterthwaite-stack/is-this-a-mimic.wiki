@@ -79,6 +79,7 @@ A condition is a value, compared with something: *Charges is 0*, *heat is at lea
   - `item.charges`, `item.state.cursed` (1 on, 0 off), `item.equipped`, `item.qty`, `item.weight`, `item.worth`, `item.fill`;
   - the character's: `char.count.attuned` (items attuned), `char.limit.attuned`, `char.carried`;
   - values: `local.heat` (the item's own Local value, else its character's), `char.local.luck` (the character's), `global.doom` (the GM's Global value). See [[GM Controls]].
+  - a control's, in its rules (*A control is used*): `control.value`; for a [socket](GM-Controls#sockets), **it holds something** / **it's empty**, **the item is …** (an item, or any of a kind) and the item's weight, worth and how many (`control.item.weight`, `control.item.worth`, `control.item.qty`).
 - **Compared:** is, isn't, is under, is at most, is over, is at least, is between.
 - **With:** a number, **on** or **off**, one of the value's choices by name, or a formula (below).
 - More than one: all of them must hold.

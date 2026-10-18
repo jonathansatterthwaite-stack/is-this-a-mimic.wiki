@@ -260,7 +260,7 @@ The party servers are sent these rules when the GM loads a campaign, and work ou
 
 ## Catalog, tables and glossary
 
-**`catalog`** items are what Catalog → Items lists:
+**`catalog`** items are what Catalog → All items lists:
 
 ```json
 { "id": "sd-sword", "type": "sd-weapon", "name": "Sword", "damage": "d8", "hands": "1", "cost": 200, "weight": 1 }

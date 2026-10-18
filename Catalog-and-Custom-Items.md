@@ -1,7 +1,7 @@
 
 ## The catalog
 
-The **Catalog** tab lists every item you can add: the core equipment from the System Reference Document 5.1 (weapons, armor, ammunition, adventuring gear, containers, equipment packs, tools and more), plus your own custom items.
+The **catalog** (**Items → Catalog**, in Edit mode) lists every item you can add: the core equipment from the System Reference Document 5.1 (weapons, armor, ammunition, adventuring gear, containers, equipment packs, tools and more), plus your own custom items.
 
 ![The catalog](images/catalog.png)
 
@@ -21,7 +21,7 @@ On a wide screen, the top templates (Weapons, Armor, Gear & Tools…) and the ot
 
 Make a homebrew weapon, a family heirloom, or a +1 version of something from the catalog:
 
-- **New custom item** (Catalog → Items) or **New item** (Catalog → My items), then pick a template.
+- **New custom item** (Catalog → All items) or **New item** (Catalog → My items), then pick a template.
 - **Customize** on any catalog item makes an editable copy of it.
 - **Edit** on an inventory item makes it a custom item (or changes the custom item it is): see [[Your Inventory]].
 
@@ -48,7 +48,7 @@ Every item in an inventory (or a hoard, or a shop) is a copy of its catalog item
 
 ## My items, Drawings and Templates
 
-The Catalog tab has four sub-tabs: **Items** (the catalog), **My items**, **Drawings** (icons you've drawn: see [[Drawn Icons]]) and **Templates**.
+The catalog has four sub-tabs: **All items** (the catalog), **My items**, **Drawings** (icons you've drawn: see [[Drawn Icons]]) and **Templates**.
 
 ![My items](images/catalog-my-items.png)
 

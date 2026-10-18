@@ -66,6 +66,7 @@ Every control has a label and a colour (its edge, a tint of its background, and 
 | **Polygon** | A shape with 3 to 8 corners, each setting its own value. Drag the handle anywhere inside: the nearer a corner, the more its value. At a corner it has it all, along an edge the two ends share it, and in the middle all share it evenly. |
 | **Board** | A picture (a map, a dial) or a blank square with **pins** to drag. Each pin sets two values, from where it is across and down. Boards can have layers, pins can be pictures, and pins can be grouped (see below). |
 | **Picture** | One of your [[drawings|Drawn Icons]] (choose one, or **Draw…** one right there), or a built-in icon. A drawing that reads Global values moves with them: a wind vane turning as you set the wind. **Local values of** lets it read a character's or an item's Local values too, or those of whoever is chosen in a Players dropdown. |
+| **Socket** | Holds one item. Players put things in from their inventory and take them out, in a panel shown to them (see [Sockets](#sockets)). |
 | **Text** | Words, and the value it shows (a doom clock's count). Its words can show values too (see below). |
 | **Tabs** | Splits the panel into tabs, with levels (see below). |
 
@@ -150,6 +151,28 @@ Every control has **Shows on**: a tab at any level (it shows while that tab is c
 Removing a tab moves its controls to the tab above it; removing a Tabs control shows its controls on every tab. Panels made with the old page and section tabs become Tabs controls by themselves.
 
 Panels belong to the campaign, on the GM's device (and in its backups), ready for the next session.
+
+## Showing a panel to players
+
+In a party, **Show to players…** on a panel's card chooses who sees it. It opens for them as a [shared screen](Party-Play#shared-screens), and they use it as you would in Play mode: hidden controls aren't there, locked ones are greyed out, pins drag and pictures can be touched.
+
+What they press, flip or drop comes to your device, which sets the values and runs the controls' rules, as if you'd done it. Their screen moves at once. A player's use can only set what that control sets.
+
+![A panel shown on a player's phone: an altar holding a golden idol, an empty pressure plate, and their At hand items below](images/panel-shown.png)
+
+While it's shown, the card says who to, with **End**, and lists the last few things players did. Changing the panel changes theirs; deleting it ends it.
+
+![The GM's card while the panel is shown](images/panel-shown-gm.png)
+
+### Sockets
+
+A **Socket** holds one item: the golden idol on its altar, a key in a lock, a gem in a statue's eye.
+
+- In a panel shown to them, a player drops an item onto a socket from their inventory or their [at hand](Party-Play#at-hand) strip, or presses **Put something in…**. It leaves their inventory and sits in the socket (*you put it in*, or *put in by …* for the others). **Take it** puts it in theirs. Each item's history says where it went.
+- On your card, each socket shows what it holds, with **Give it back** for what a player put in.
+- **Starts holding** (in its editor) puts an item from the catalog in it each time the panel is shown: the idol, waiting to be taken.
+- Putting something in or taking it out is **A control is used**, so its rules can ask **it holds something** or **it's empty**, **the item is …** (an item, or any of a kind), and **the item weighs …** (see [[Item States and Rules]]). Swap the idol for a bag of sand that weighs too little, and the trap springs.
+- Ending the showing gives back what players put in.
 
 ## Connections
 

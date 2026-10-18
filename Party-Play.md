@@ -40,8 +40,22 @@ Players with characters already on their device choose which to play, can make a
 - **Several characters**: bring more with **Bring a character**, and switch between them with the name at the top.
 - **Removing players**: the host can remove a player who isn't connected, with the bin button on their card. Their own device keeps its copy, and the host can download a backup of it first.
 
+## Shared screens
+
+What one device shows the others is a **shared screen**: an item someone shows you (**Show…**), a [[trade|Trading]], treasure the GM shares out ([[Treasure]]) or a panel of the GM's ([[GM Controls|GM-Controls#showing-a-panel-to-players]]).
+
+- It opens by itself, once: docked beside the view on a wide screen (the rest of the app stays usable), or filling a phone's screen. If you're in the middle of something, it waits instead.
+- **—** puts it away in the **Shared** tray: the **Shared** button at the top (with a count; it glows when something new is waiting) and, on a phone, chips just above the tabs. Tap one to go back to it.
+- It stays until whoever shared it ends it, or leaves the party. The tray lists what's shared with you, and under **Yours** what you're sharing, with **End** (or **Walk away** for a trade).
+
+![The Shared tray](images/shared-tray.png)
+
+## At hand
+
+**Keep at hand** (in an item's menu or details, in a party) bookmarks up to six of your items. They stay where they are, marked **★ at hand** in your lists. A trade, and a GM's panel with sockets, show them as tiles along the bottom: drag one onto your side of the trade or into a socket, or tap it (on a phone) for where it can go, its details, or **Take it off at hand**.
+
 ## The GM
 
-The host is the GM until it makes another device a GM (**Make GM** on the Party tab's devices). The GM needn't play a character, and needn't be the host. GMs get the **GM** tab: controls and values, every player at a glance, and treasure. They also choose the campaign the party plays. See [[Running the Game]].
+The host is the GM until it makes another device a GM (**Make GM** on the Party tab's devices). The GM needn't play a character, and needn't be the host. GMs get the **GM** tab (controls and values, and every player at a glance) and **Treasure** in the Items tab. They also choose the campaign the party plays. See [[Running the Game]].
 
 There are no passwords, so only host on a network you trust.

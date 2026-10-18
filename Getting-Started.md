@@ -29,7 +29,7 @@ The Adventurer starts with a few things to try, each saying what it does in its 
 Keep them, change them, or remove them. They're the same kind of [[drawn icons|Drawn Icons]] you can make yourself. (A game system can leave them out.)
 
 1. Set **STR** and **DEX** in the character panel (D&D 5e). They drive your carrying capacity, Armor Class and attacks. Another game system's panels have their own.
-2. Open the **Catalog** tab and add your starting gear. An equipment pack (e.g. *Explorer's Pack*) can be unpacked straight into a backpack: see [[Containers]].
+2. Open **Items → Catalog** and add your starting gear. An equipment pack (e.g. *Explorer's Pack*) can be unpacked straight into a backpack: see [[Containers]].
 3. Add your coins by tapping them in the character panel (see [[Coins]]).
 4. Equip your armor and weapons with the shield or sword button on their rows. Your AC and the [[Equipment]] panel update.
 
@@ -40,9 +40,8 @@ Keep them, change them, or remove them. They're the same kind of [[drawn icons|D
 | Tab | What's there |
 |---|---|
 | **Inventory** | Your character: stats, attacks and everything carried. See [[Your Inventory]]. |
-| **Catalog** | Every item you can add, from the SRD 5.1, plus your own: **Items**, **My items**, **Drawings** and **Templates**. See [[Catalog and Custom Items]]. |
-| **Shops** | Shops to buy from and sell to. See [[Shops]]. |
-| **GM** | Only for GMs: controls and values, the players at a glance, treasure. See [[Running the Game]]. |
+| **Items** | **Shops** to buy from and sell to ([[Shops]]); in Edit mode the **Catalog**, every item you can add, from the SRD 5.1, plus your own ([[Catalog and Custom Items]]); for GMs, **Treasure** ([[Treasure]]). |
+| **GM** | Only for GMs: controls and values, and the players at a glance. See [[Running the Game]]. |
 | **Party** | Only in a party: the other players, trades, and for the host the devices. See [[Party Play]]. |
 | **Settings** | **This device** (mode, role, animations, the party, this guide), **Campaigns** (each one's characters and rules) and **Files** (everything you've made, and backups). See [[Settings and Backups]], [[Campaigns]] and [[Files]]. |
 

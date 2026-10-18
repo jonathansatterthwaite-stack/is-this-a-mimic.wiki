@@ -8,7 +8,7 @@ The Settings tab has three sub-tabs: **This device**, **[[Campaigns]]** and **[[
 
 ## Mode: Play or Edit
 
-**Play** is for the table: your gear comes from the GM, shops, trades and treasure. It puts away the **Catalog**, making and editing items, and a GM's shop, panel and table editing (shops still open and close, treasure is still given, panels still work). Only things that count in play go up and down (see [[Your Inventory]]). You can still rename your copies (**Display name**) and write in paper and books.
+**Play** is for the table: your gear comes from the GM, shops, trades and treasure. It puts away the **Catalog** (Items keeps **Shops**), making and editing items, and a GM's shop, panel and table editing (shops still open and close, treasure is still given, panels still work). Only things that count in play go up and down (see [[Your Inventory]]). You can still rename your copies (**Display name**) and write in paper and books.
 
 **Edit** lets you make and change everything. It's set per device.
 

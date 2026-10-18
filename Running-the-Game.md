@@ -5,9 +5,9 @@ The **GM** runs the game: shops, [[controls and values|GM Controls]], [[treasure
 
 Set **Settings → This device → Role on this device** to **GM**. The **GM** tab appears, and you can prepare each campaign before the session:
 
-- **Shops**: stock them in the Shops tab ([[Shops]]).
+- **Shops**: stock them in **Items → Shops** ([[Shops]]).
 - **Controls**: panels of sliders, switches and maps, and the values they set, ready for the session (see [[GM Controls]]).
-- **Treasure**: hoards and treasure tables (see [[Treasure]]).
+- **Treasure**: hoards and treasure tables, in **Items → Treasure** (see [[Treasure]]).
 - **Rules**: the campaign's rule book (Controls → **Rules**): world rules (a gale closes a shop), and rules for characters and kinds of item (see [[the rule book|Item States and Rules#the-rule-book]]).
 
 ![Preparing as GM: the Controls tab with a panel](images/gm-prep.png)
