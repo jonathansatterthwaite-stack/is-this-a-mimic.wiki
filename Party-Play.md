@@ -52,7 +52,15 @@ What one device shows the others is a **shared screen**: an item someone shows y
 
 ## At hand
 
-**Keep at hand** (in an item's menu or details, in a party) bookmarks up to six of your items. They stay where they are, marked **★ at hand** in your lists. A trade, and a GM's panel with sockets, show them as tiles along the bottom: drag one onto your side of the trade or into a socket, or tap it (on a phone) for where it can go, its details, or **Take it off at hand**.
+**Keep at hand** (in an item's menu or details) bookmarks up to five of your items, in a party or not. They stay where they are, marked **★ at hand** in your lists.
+
+The **star** in the middle of the top bar (on a phone, on the bottom bar) pulls out the **At hand drawer**: against the top bar, or on a phone a second bar above the bottom one, with the star riding on its edge. It stays out until you tap the star again, through other tabs and windows, and next time too. Tap an item for its details; press and hold it for its menu.
+
+![The At hand drawer pulled out against the top bar](images/at-hand-drawer.png)
+
+<img src="images/at-hand-phone.png" alt="The At hand drawer on a phone: a second bar above the tabs" width="300">
+
+On a trade or a panel with sockets, the drawer's items can go straight in: drag one onto your side of the trade or into a socket, or tap it for where it can go (*Put it in what you give*, *Put it in The plate*), its details, or **Take it off at hand**. A shared screen that covers the top bar has a star in its own header for the drawer.
 
 ## The GM
 

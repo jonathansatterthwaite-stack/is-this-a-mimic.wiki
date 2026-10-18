@@ -14,7 +14,7 @@ Each side is what that player gives:
 
 - **Your side:** drag items in from your inventory (a wide screen), or **+ Add** to pick them (for a stack, choose how many). Add coins and a note if you like. **×** takes something out.
 - **Ask for…** something of theirs: it shows on their side, dashed, with **Put it in** for them.
-- Items you keep [at hand](Party-Play#at-hand) are along the bottom: drag one onto your side, or tap it.
+- Items you keep [at hand](Party-Play#at-hand) are in the At hand drawer: drag one onto your side, or tap it for *Put it in what you give*.
 
 Both of you see every change as it happens. When you're happy, press **Agree**. Any change to either side clears both agreements, so nobody agrees to something that changed afterwards.
 

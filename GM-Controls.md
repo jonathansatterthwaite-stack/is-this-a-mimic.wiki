@@ -41,7 +41,7 @@ A **panel** is a grid you fill with controls, arranged as suits you. Each contro
 
 ![A panel: tabs, sliders, switches, buttons, a dropdown, a polygon and a two-handled slider](images/gm-panel.png)
 
-**New panel** makes one: give it a name and a grid size (6 columns by 4 rows to start; the cells are always square). It opens in **Arrange** mode.
+**New panel** makes one: give it a name and a grid size (6 columns by 4 rows to start; the cells are always square). Panels follow the top bar's **Play / Edit** switch: in **Edit** mode you arrange them, in **Play** mode you use them.
 
 ### Arranging
 
@@ -51,7 +51,9 @@ A **panel** is a grid you fill with controls, arranged as suits you. Each contro
 - Drag a control to move it, or drag its corner to resize it. With a control selected, the arrow keys move it and **Shift**+arrows resize it.
 - The **pencil** (over each control's corner) edits a control, or removes it.
 - A control dropped onto another turns red and goes back.
-- **Done** finishes arranging.
+- Switch to **Play** (the top bar) to use the panel.
+
+**Preview** (on its card, in either mode) shows it as players will see it, to try out: see [Previewing a panel](#previewing-a-panel).
 
 ### Kinds of control
 
@@ -152,13 +154,37 @@ Removing a tab moves its controls to the tab above it; removing a Tabs control s
 
 Panels belong to the campaign, on the GM's device (and in its backups), ready for the next session.
 
+### How players see it
+
+A panel's editor has **How players see it**: whether players see each control's **labels**, its **values** (a slider's number, a Text control's value), **notes and hints** (the lock badge, a socket's hints, who put something in, the note under a shown panel), **borders**, its **colour edge and tint**, and the **card** behind it; **rounded or square corners**; the **text size**; the **font** (the app's, serif, plain, typewriter, or handwritten, which depends on the device's fonts); and for the panel itself the **gaps between controls**, the **space around it**, and **its name** on players' screens.
+
+![How players see it, and Style (CSS), in a panel's editor](images/panel-look.png)
+
+Each control's editor has the same choices for itself, each **As the panel** unless you set its own: one big readout, the rest plain.
+
+Players see the panel this way, and so does its preview. Your own card shows everything, so you can work with it; the **eye** on its card switches it to *As players see it* and back (in Play mode).
+
+![The vault door as players see it: no borders or colours, a serif font, larger text, wider gaps](images/panel-styled.png)
+
+**Style (CSS)**, in the panel's editor, is your own CSS for how players see it. It only reaches that panel: `&` is the panel itself, `.cp-cell` each control (`[data-label="Ring the bell"]` picks one by its label, `.cp-type-slider` a kind), and `.cp-label`, `.cp-out` and `.cp-readout` (values), `.cp-btn`, `.cp-switch`, `.cp-socket` and `.cp-grid` its parts. Anything that could reach outside the panel is taken out, and the editor says what: `@import`, `@font-face`, links to other places, fixed or sticky positioning.
+
+## Previewing a panel
+
+**Preview** on a panel's card shows it as players would see it: hidden controls aren't there, locked ones are greyed out, and it has its look. On a wide screen it docks beside the card, so you can arrange the panel (in Edit mode) and watch the preview follow.
+
+It's a **practice run**: what you do works as it would for players. Values change, words update, controls show, hide and lock, and the controls' rules run (their messages start *Practice:*). Nothing is sent or saved: **Start again**, or closing it, puts everything back. Item rules and world rules wait until you close it, since they'd change real inventories and shops, and a rule that opens a shop just says it would. While a preview is open, panel cards say **practice run**, since they show its values too.
+
+A socket's starting item is there to take, and **Test item…** puts in any item from the catalog, so you can try a socket's rules without touching anyone's inventory.
+
+![A preview docked beside its panel, after ringing the bell: the door is 1, the secret lever shows](images/panel-preview.png)
+
 ## Showing a panel to players
 
 In a party, **Show to players…** on a panel's card chooses who sees it. It opens for them as a [shared screen](Party-Play#shared-screens), and they use it as you would in Play mode: hidden controls aren't there, locked ones are greyed out, pins drag and pictures can be touched.
 
 What they press, flip or drop comes to your device, which sets the values and runs the controls' rules, as if you'd done it. Their screen moves at once. A player's use can only set what that control sets.
 
-![A panel shown on a player's phone: an altar holding a golden idol, an empty pressure plate, and their At hand items below](images/panel-shown.png)
+![A panel shown on a player's phone: an altar holding a golden idol, an empty pressure plate, and the At hand drawer below](images/panel-shown.png)
 
 While it's shown, the card says who to, with **End**, and lists the last few things players did. Changing the panel changes theirs; deleting it ends it.
 
@@ -168,8 +194,8 @@ While it's shown, the card says who to, with **End**, and lists the last few thi
 
 A **Socket** holds one item: the golden idol on its altar, a key in a lock, a gem in a statue's eye.
 
-- In a panel shown to them, a player drops an item onto a socket from their inventory or their [at hand](Party-Play#at-hand) strip, or presses **Put something in…**. It leaves their inventory and sits in the socket (*you put it in*, or *put in by …* for the others). **Take it** puts it in theirs. Each item's history says where it went.
-- On your card, each socket shows what it holds, with **Give it back** for what a player put in.
+- In a panel shown to them, a player drops an item onto a socket from their inventory or their [At hand drawer](Party-Play#at-hand) (or taps it there for *Put it in…*), or presses **Put something in…**. It leaves their inventory and sits in the socket (*you put it in*, or *put in by …* for the others). Each item's history says where it went.
+- What a socket holds is a tile, as in an inventory: tap it for its details, with **Take it** (for a player: back into their inventory) or, on your card, **Give it back** for what a player put in. Press and hold it for those as a menu.
 - **Starts holding** (in its editor) puts an item from the catalog in it each time the panel is shown: the idol, waiting to be taken.
 - Putting something in or taking it out is **A control is used**, so its rules can ask **it holds something** or **it's empty**, **the item is …** (an item, or any of a kind), and **the item weighs …** (see [[Item States and Rules]]). Swap the idol for a bag of sand that weighs too little, and the trap springs.
 - Ending the showing gives back what players put in.
