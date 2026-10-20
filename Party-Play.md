@@ -54,7 +54,7 @@ What one device shows the others is a **shared screen**: an item someone shows y
 
 **Keep at hand** (in an item's menu or details) bookmarks up to five of your items, in a party or not. They stay where they are, marked **★ at hand** in your lists.
 
-The **star** in the middle of the top bar (on a phone, on the bottom bar) pulls out the **At hand drawer**: against the top bar, or on a phone a second bar above the bottom one, with the star riding on its edge. It stays out until you tap the star again, through other tabs and windows, and next time too. Tap an item for its details; press and hold it for its menu.
+The **star** in the middle of the top bar (on a phone, on the bottom bar) pulls out the **At hand drawer**: against the top bar, opening over the page without moving anything, or on a phone a second bar above the bottom one, with the star riding on its edge. It stays out until you tap the star again, through other tabs and windows, and next time too. Tap an item for its details; press and hold it for its menu.
 
 ![The At hand drawer pulled out against the top bar](images/at-hand-drawer.png)
 

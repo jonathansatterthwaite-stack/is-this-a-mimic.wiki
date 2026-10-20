@@ -41,13 +41,19 @@ A **panel** is a grid you fill with controls, arranged as suits you. Each contro
 
 ![A panel: tabs, sliders, switches, buttons, a dropdown, a polygon and a two-handled slider](images/gm-panel.png)
 
-**New panel** makes one: give it a name and a grid size (6 columns by 4 rows to start; the cells are always square). Panels follow the top bar's **Play / Edit** switch: in **Edit** mode you arrange them, in **Play** mode you use them.
+**New panel** makes one: give it a name, a **Size** and how many rows (the cells are always square):
+
+- **Phone**: 8 cells across, drawn at a phone's width everywhere, your own card too, so you arrange it as players will see it. This is the size to show to players: only a Phone panel offers **Show to players…**.
+- **Desktop**: 24 cells across, as wide as your screen: your own controls.
+
+Changing a panel's size (in its editor) keeps each control where it fits and moves the rest below. Rows: as many as it needs, up to 96. Panels follow the top bar's **Play / Edit** switch: in **Edit** mode you arrange them, in **Play** mode you use them.
 
 ### Arranging
 
 ![Arranging a panel](images/gm-panel-arrange.png)
 
-- **+** on an empty cell adds a control there.
+- The grid is drawn as lines. **Drag a box** over free cells and the new control is that size (the box turns red over another control, or off the panel); or **click a cell** for one sized for its kind (a slider 4 × 2 cells, most controls 2 × 2, a board or polygon 6 × 6). On a phone, tap a cell; a swipe still scrolls.
+- **Add a control** (above the grid) puts one in the first free place, from the keyboard too.
 - Drag a control to move it, or drag its corner to resize it. With a control selected, the arrow keys move it and **Shift**+arrows resize it.
 - The **pencil** (over each control's corner) edits a control, or removes it.
 - A control dropped onto another turns red and goes back.
@@ -180,7 +186,7 @@ A socket's starting item is there to take, and **Test item…** puts in any item
 
 ## Showing a panel to players
 
-In a party, **Show to players…** on a panel's card chooses who sees it. It opens for them as a [shared screen](Party-Play#shared-screens), and they use it as you would in Play mode: hidden controls aren't there, locked ones are greyed out, pins drag and pictures can be touched.
+In a party, **Show to players…** on a Phone panel's card chooses who sees it. It opens for them as a [shared screen](Party-Play#shared-screens), and they use it as you would in Play mode: hidden controls aren't there, locked ones are greyed out, pins drag and pictures can be touched.
 
 What they press, flip or drop comes to your device, which sets the values and runs the controls' rules, as if you'd done it. Their screen moves at once. A player's use can only set what that control sets.
 
@@ -195,7 +201,7 @@ While it's shown, the card says who to, with **End**, and lists the last few thi
 A **Socket** holds one item: the golden idol on its altar, a key in a lock, a gem in a statue's eye.
 
 - In a panel shown to them, a player drops an item onto a socket from their inventory or their [At hand drawer](Party-Play#at-hand) (or taps it there for *Put it in…*), or presses **Put something in…**. It leaves their inventory and sits in the socket (*you put it in*, or *put in by …* for the others). Each item's history says where it went.
-- What a socket holds is a tile, as in an inventory: tap it for its details, with **Take it** (for a player: back into their inventory) or, on your card, **Give it back** for what a player put in. Press and hold it for those as a menu.
+- What a socket holds is a tile, as in an inventory: tap it for its details, with **Take it** (for a player: back into their inventory) or, on your card, **Give it back** for what a player put in. Press and hold it for those as a menu. On a wide screen a player can also drag it out onto their inventory to take it (the inventory is outlined while they drag).
 - **Starts holding** (in its editor) puts an item from the catalog in it each time the panel is shown: the idol, waiting to be taken.
 - Putting something in or taking it out is **A control is used**, so its rules can ask **it holds something** or **it's empty**, **the item is …** (an item, or any of a kind), and **the item weighs …** (see [[Item States and Rules]]). Swap the idol for a bag of sand that weighs too little, and the trap springs.
 - Ending the showing gives back what players put in.
