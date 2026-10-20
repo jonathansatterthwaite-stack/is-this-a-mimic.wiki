@@ -29,6 +29,7 @@
 - [[Files]]
 - [[Writing a Game System]]
 - [[Troubleshooting]]
+- [[Glossary]]
 - [[Developing]]
 
 [Download Is This A Mimic(s)?](https://github.com/jonathansatterthwaite-stack/is-this-a-mimic/releases/latest)

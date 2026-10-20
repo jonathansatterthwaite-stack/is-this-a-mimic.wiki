@@ -47,6 +47,7 @@ See [[Getting Started]] for installing and your first character.
 - [[Files]]: everything you've made, and game systems: export, copy, move, delete, import.
 - [[Writing a Game System]]: for other games: templates, states, money, panels.
 - [[Troubleshooting]]: install warnings, joining problems, where your data is.
+- [[Glossary]]: the name of every part of the app, with labelled pictures.
 - [[Developing]]: running it from source, building the apps, where things are.
 
 Is This A Mimic(s)? includes material from the System Reference Document 5.1 by Wizards of the Coast LLC (CC BY 4.0). It's an unofficial fan tool.
